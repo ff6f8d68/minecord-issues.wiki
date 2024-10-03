@@ -1,0 +1,1 @@
+the "@minecord ✓official" bot is the included automod/bot
